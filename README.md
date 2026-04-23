@@ -12,11 +12,9 @@
 | **Person 3** | Pointers & Functions + Common Pitfalls |
 
 ---
-
-## 🎤 Person 1 — Introduction to Pointers: What, Why & How
-*Estimated time: ~2.5 minutes*
-
----
+<details>
+<summary>🎤 Person 1 — Introduction to Pointers: What, Why & How
+</summary>
 
 Good [morning/afternoon], everyone.
 
@@ -97,14 +95,13 @@ So to summarize what I've covered:
 Now, my teammate [Person 2's name] will take you deeper — into **pointer arithmetic and how pointers work with arrays**.
 
 Thank you!
+</details>
 
 ---
----
 
-## 🎤 Person 2 — Pointer Arithmetic & Pointers with Arrays
-*Estimated time: ~2.5 minutes*
-
----
+<details>
+<summary>🎤 Person 2 — Pointer Arithmetic & Pointers with Arrays
+</summary>
 
 Thanks, [Person 1's name]!
 
@@ -195,14 +192,12 @@ To recap:
 With that, I'll hand it over to [Person 3's name] to cover **pointers with functions and common mistakes** to avoid.
 
 Thank you!
+</details>
 
 ---
----
 
-## 🎤 Person 3 — Pointers with Functions & Common Pitfalls
-*Estimated time: ~2.5 minutes*
-
----
+<details>
+## <summary>🎤 Person 3 — Pointers with Functions & Common Pitfalls</summary>
 
 Thank you, [Person 2's name]!
 
@@ -304,5 +299,5 @@ We hope this presentation gave you a clear picture of what pointers are, how to 
 Thank you all for listening! We're happy to take any questions.
 
 ---
-
 *End of Presentation Scripts*
+</details>
